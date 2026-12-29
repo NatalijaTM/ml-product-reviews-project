@@ -36,7 +36,7 @@ preprocessor = ColumnTransformer(
 
 pipeline = Pipeline([
     ("preprocessing", preprocessor),
-    ("classifier", RandomForestClassifier)])
+    ("classifier", RandomForestClassifier())])
 
 # Train model to entire dataset
 pipeline.fit(X, y)
