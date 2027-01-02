@@ -14,4 +14,7 @@ The project was developed as part of a learning module, where is demonstrated al
      - train_model.py # Script for training and saving the model
      - test_model.py # Script for testing saved model
 - README.md
-     
+
+## Acknowledgements
+
+This project was developed as part of the ITAcademy machine learning course, with guidance and learning materials provided during the course.
